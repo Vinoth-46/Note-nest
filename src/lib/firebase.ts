@@ -4,13 +4,13 @@ import { getFirestore } from "firebase/firestore";
 let analytics: any;
 
 const firebaseConfig = {
-  apiKey: "AIzaSyDYR7QU9Y00DDE1VA79ycgQRMTaDARavzw",
-  authDomain: "notenest-9a02d.firebaseapp.com",
-  projectId: "notenest-9a02d",
-  storageBucket: "notenest-9a02d.appspot.com", // ✅ Fixed here
-  messagingSenderId: "911112257627",
-  appId: "1:911112257627:web:e7eeb96b2e710b286dff7e",
-  measurementId: "G-KV9XR634CH"
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
+  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
+  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
+  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
+  appId: import.meta.env.VITE_FIREBASE_APP_ID,
+  measurementId: import.meta.env.VITE_FIREBASE_MEASUREMENT_ID
 };
 
 // Initialize Firebase
